@@ -1,7 +1,7 @@
 // A very small service worker. Chrome needs one before it offers "Install app".
 // The POS needs the internet, so the only thing it does is show a friendly
 // message when the phone has no connection.
-var CACHE = "club-icon-shell-v1";
+var CACHE = "pos-shell-v1";
 var SHELL = ["./offline.html", "./icon-192.png"];
 
 self.addEventListener("install", function (event) {
