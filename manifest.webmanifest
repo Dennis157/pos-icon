@@ -1,8 +1,8 @@
 {
   "id": "./",
-  "name": "Wines & Spirits POS",
-  "short_name": "POS",
-  "description": "Point of sale for the wines and spirits shop",
+  "name": "Wines & Spirits",
+  "short_name": "Wines & Spirits",
+  "description": "Point of sale for Wines & Spirits",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
