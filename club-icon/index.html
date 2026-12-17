@@ -28,7 +28,7 @@
 <body>
   <div id="box">
     <img src="icon-192.png" alt="CLUB ICON">
-    <h1>CLUB ICON POS</h1>
+    <h1>CLUB ICON</h1>
     <p id="status">One moment...</p>
 
     <button id="install" class="button" type="button">Install the app</button>
@@ -37,11 +37,11 @@
     <div id="help">
       <p><b>Android (Chrome):</b> tap the button above. If there is no button, tap the three dots at the top right, then <b>Install app</b>.</p>
       <p><b>iPhone (Safari):</b> tap the Share button, then <b>Add to Home Screen</b>.</p>
-      <p>After installing, open the POS from the new icon on your home screen.</p>
+      <p>After installing, open CLUB ICON from the new icon on your home screen.</p>
     </div>
 
     <div id="setup">
-      <p><b>The POS link is not set yet.</b></p>
+      <p><b>The app link is not set yet.</b></p>
       <p>Open the file <b>config.js</b> in this repository and put your POS link between the quotes. It starts with https://script.google.com/ and ends with /exec.</p>
     </div>
   </div>
@@ -69,8 +69,8 @@
       show("status", "none");
       show("setup", "block");
     } else if (installed) {
-      // opened from the app icon: go straight to the POS
-      document.getElementById("status").textContent = "Opening the POS...";
+      // opened from the app icon: go straight to the app
+      document.getElementById("status").textContent = "Opening CLUB ICON...";
       document.getElementById("open").href = POS_URL;
       show("open", "inline-block");
       setTimeout(function () {
@@ -78,7 +78,7 @@
       }, 400);
     } else {
       // opened in a browser: stay on this page so the browser can offer to install it
-      document.getElementById("status").textContent = "Install the POS on this phone, then open it from your home screen.";
+      document.getElementById("status").textContent = "Install CLUB ICON on this phone, then open it from your home screen.";
       document.getElementById("open").href = POS_URL;
       show("open", "inline-block");
       show("help", "block");
